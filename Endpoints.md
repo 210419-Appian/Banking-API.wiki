@@ -2,7 +2,7 @@
 The below endpoints generally follow a RESTful pattern. Where the URI describes the relevant resource and the HTTP Method describes the action to perform. Path variables (e.g. `/:userId`) are used to identify specific resources as part of the URI. These are placeholders, such as for a userId.
 ## Security
   Security is handled through session storage.
-  If a user does not have permission to access a particular endpoint it should return the following:
+  If a user does not have permission to access a particular endpoint it will return the following:
   * **Status Code:** `401 UNAUTHORIZED`
     **Content:**
     ```json
@@ -70,7 +70,7 @@ These endpoints are not RESTful, but are included to more conveniently simulate 
 * **Allowed Roles:** `Admin`
 
 * **Request:**
-  Note: All fields must be included and the userId should be zero
+  Note: All fields should be included and the userId should be zero
   ```json
   User
   ```
