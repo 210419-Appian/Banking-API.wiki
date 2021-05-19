@@ -247,7 +247,6 @@ These endpoints *are* RESTful, and generally provide basic CRUD operations for E
 
 ### **Find Accounts By User**
 * **URL:** `/accounts/owner/:userId`
-  For a challenge you could do this instead: `/accounts/owner/:userId?accountType=type`
 
 * **Method:** `GET`
 
